@@ -2,7 +2,7 @@
   
 A Machine Learning project that predicts California house prices using the California Housing dataset.
 
-## Features
+## Features 
 - Exploratory Data Analysis (EDA)
 - Missing value handling
 - Categorical data encoding
