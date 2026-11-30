@@ -1,5 +1,5 @@
 # House Price Predictor 🏠
-
+  
 A Machine Learning project that predicts California house prices using the California Housing dataset.
 
 ## Features
