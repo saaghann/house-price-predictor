@@ -6,7 +6,7 @@ A Machine Learning project that predicts California house prices using the Calif
 - Exploratory Data Analysis (EDA)
 - Missing value handling
 - Categorical data encoding
-- Linear Regression
+- Linear Regression  
 - Random Forest Regression
 - Model evaluation and comparison
 - House price prediction for new inputs
