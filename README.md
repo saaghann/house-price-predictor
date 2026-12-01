@@ -9,7 +9,7 @@ A Machine Learning project that predicts California house prices using the Calif
 - Linear Regression  
 - Random Forest Regression
 - Model evaluation and comparison
-- House price prediction for new inputs
+- House price prediction for new inputs  
 - Actual vs Predicted visualization
 
 ## Technologies Used
