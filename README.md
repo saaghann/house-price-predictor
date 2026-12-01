@@ -4,7 +4,7 @@ A Machine Learning project that predicts California house prices using the Calif
 
 ## Features 
 - Exploratory Data Analysis (EDA)
-- Missing value handling
+- Missing value handling  
 - Categorical data encoding
 - Linear Regression  
 - Random Forest Regression
