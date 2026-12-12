@@ -7,7 +7,7 @@ import seaborn as sns
 # Load dataset
 df = pd.read_csv("data/housing.csv")
 
-# Display first 10 records
+# Display first 10 records  
 print("========== HOUSING DATA ==========")
 print(df.head(10))
 
