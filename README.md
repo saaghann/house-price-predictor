@@ -15,7 +15,7 @@ A Machine Learning project that predicts California house prices using the Calif
 ## Technologies Used
 - Python
 - Pandas
-- NumPy
+- NumPy 
 - Matplotlib
 - Seaborn
 - Scikit-learn
